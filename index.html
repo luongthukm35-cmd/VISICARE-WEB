@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phòng khám mắt VisiCare - Chăm sóc thị lực toàn diện</title>
+<meta name="description" content="Phòng khám mắt VisiCare - chăm sóc thị lực toàn diện, minh bạch và tận tâm tại Hà Nội.">
+<link rel="icon" href="img/logo.jpg">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');try{document.documentElement.dataset.auth=localStorage.getItem('visicare-auth')||'in'}catch(e){document.documentElement.dataset.auth='in'}</script>
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <div class="page">
+      <span>7:30 - 12:00 &amp; 13:00 - 20:00 (Các ngày trong tuần)</span>
+      <span class="loc">
+        <svg viewBox="0 0 16 16" aria-hidden="true">
+          <path d="M8 14.6s4.6-4 4.6-7.600a4.600 4.600 0 10-9.200 0C3.400 10.600 8 14.600 8 14.600z" fill="none" stroke="#6f7f99" stroke-width="1.100"/>
+          <circle cx="8" cy="7" r="1.600" fill="none" stroke="#6f7f99" stroke-width="1.100"/>
+        </svg>102 Nguyễn Du</span>
+      <span class="hotline">Hotline:0988.XXX.XXX</span>
+    </div>
+  </div>
+  <nav class="navbar" aria-label="Menu chính">
+    <div class="page">
+      <a class="brand" href="index.html" aria-label="VisiCare - Trang chủ"><img src="img/logo.jpg" alt="Logo VisiCare"></a>
+      <a class="brand-name" href="index.html">Phòng khám mắt VisiCare</a>
+      <button class="nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false"><i></i></button>
+      <ul class="menu">
+        <li class="has-sub"><a class="active" href="index.html">Trang chủ</a>
+          <ul class="sub">
+            <li><a href="doi-ngu-bac-si.html">Đội ngũ bác sĩ</a></li>
+            <li><a href="trang-thiet-bi.html">Hệ thống trang thiết bị</a></li>
+          </ul>
+        </li>
+        <li class="has-sub"><a href="dich-vu.html">Dịch vụ</a>
+          <ul class="sub">
+            <li><a href="chi-tiet-dich-vu.html">Khám mắt tổng quát</a></li>
+            <li><a href="dich-vu.html"#kham-do-cat-kinh>Khám và đo cắt kính</a></li>
+            <li><a href="dich-vu.html#phau-thuat-khuc-xa">Phẫu thuật khúc xạ</a></li>
+            <li><a href="dich-vu.html#thay-thuy-tinh-the">Phẫu thuật thay thủy tinh thể</a></li>
+            <li><a href="dich-vu.html#dieu-tri-vong-mac">Điều trị võng mạc</a></li>
+            <li><a href="dich-vu.html#kho-mat-ipl">Liệu trình điều trị khô mắt IPL</a></li>
+          </ul>
+        </li>
+        <li class="has-sub"><a href="#">Tin tức</a>
+          <ul class="sub">
+            <li><a href="#">Thông tin nhãn khoa</a></li>
+            <li><a href="#">Tin sự kiện</a></li>
+          </ul>
+        </li>
+        <li><a href="index.html#danh-gia">Đánh giá</a></li>
+        <li><a href="tra-cuu-ho-so.html">Tra cứu hồ sơ</a></li>
+        <li><a href="#lien-he">Liên hệ</a></li>
+        <!-- Chỉ hiện trên điện thoại (trên máy tính dùng nút avatar bên phải) -->
+        <li class="menu-auth" data-show="in"><a href="tra-cuu-ho-so.html">Hồ sơ khám của tôi</a></li>
+        <li class="menu-auth" data-show="in"><a href="#" data-logout>Đăng xuất</a></li>
+        <li class="menu-auth" data-show="out"><a href="#" data-login>Đăng nhập</a></li>
+      </ul>
+      <a class="btn nav-cta" href="#dang-ky-kham" data-book>Đăng ký khám</a>
+      <div class="auth">
+        <!-- Đã đăng nhập: ảnh đại diện + menu nhỏ; chưa đăng nhập: nút "Đăng nhập" (trạng thái do main.js quản lý) -->
+        <div class="user" data-show="in">
+          <button class="avatar-dot" type="button" aria-haspopup="true" aria-label="Tài khoản"><img src="img/avt.jpg" alt="Ảnh đại diện"></button>
+          <ul class="user-menu">
+            <li class="user-name">Nguyễn Thị B<small>SĐT: 0987 654 321</small></li>
+            <li><a href="tra-cuu-ho-so.html">Hồ sơ khám của tôi</a></li>
+            <li><a href="#" data-logout>Đăng xuất</a></li>
+          </ul>
+        </div>
+        <a class="btn-login" href="#" data-login data-show="out">Đăng nhập</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+<section class="hero hero-home"><div class="page">
+    <div class="hero-text">
+      <p class="eyebrow load" style="--d:.05s">Phòng khám mắt VisiCare</p>
+      <h1 class="load" style="--d:.15s">Chăm Sóc Thị Lực Toàn Diện<br>Minh Bạch &amp; Tận Tâm</h1>
+      <p class="lead load" style="--d:.25s">Đội ngũ bác sĩ chuyên khoa đầu ngành tại Hà Nội.<br class="d"> Trang thiết bị hiện đại, quy trình tối giản –<br class="d"> Đặt lịch online không phải chờ đợi.</p>
+      <div class="cta-row load" style="--d:.4s">
+        <a class="btn" href="#dang-ky-kham" data-book>Đăng ký khám</a>
+        <a class="btn btn-ghost" href="tel:0988000000">Gọi hotline</a>
+      </div>
+    </div>
+    <div class="hero-photo load" style="--d:.2s"><img src="img/doingu.jpg" alt="Đội ngũ bác sĩ VisiCare"></div>
+  </div></section>
+
+  <section class="stats-wrap"><div class="stats reveal">
+    <div><b>7</b><span>Bác sĩ chuyên khoa</span></div>
+    <div><b>25+</b><span>Năm kinh nghiệm lâm sàng</span></div>
+    <div><b>4</b><span>Hệ thống máy chuyên sâu</span></div>
+    <div><b>7:30–20:00</b><span>Mở cửa tất cả các ngày</span></div>
+  </div></section>
+
+  <section class="section team-home" id="doi-ngu">
+    <h2 class="h2 reveal">Đội ngũ bác sĩ chuyên khoa</h2>
+    <div class="team-grid">
+      <article class="person reveal" style="--d:0.00s">
+        <div class="ring"><img src="img/bs_NMAnh.png" alt="ThS.BS Nguyễn Minh Anh"></div>
+        <h3>ThS.BS Nguyễn Minh Anh</h3>
+        <p><span class="nowrap">Chuyên khoa Mắt &amp; Phẫu thuật khúc xạ</span><br>15 năm kinh nghiệm</p>
+      </article>
+      <article class="person reveal" style="--d:0.12s">
+        <div class="ring"><img src="img/bs_PTTHuong.webp" alt="TS.BS Phạm Thị Thanh Hương"></div>
+        <h3>TS.BS Phạm Thị Thanh Hương</h3>
+        <p>Chuyên gia kiểm soát cận&nbsp;thị<br class="d"> và dịch&nbsp;kính võng&nbsp;mạc<br>15 năm kinh nghiệm</p>
+      </article>
+      <article class="person reveal" style="--d:0.24s">
+        <div class="ring"><img src="img/bs_LQHuy.webp" alt="TS.BS Lê Quang Huy"></div>
+        <h3>TS.BS Lê Quang Huy</h3>
+        <p><span class="nowrap">Chuyên khoa Phẫu thuật đục thủy tinh thể</span><br>22 năm kinh nghiệm</p>
+      </article>
+      <article class="person reveal" style="--d:0.36s">
+        <div class="ring"><img src="img/bs_TTHa.jpg" alt="BSCKII Trần Thu Hà"></div>
+        <h3>BSCKII Trần Thu Hà</h3>
+        <p><span class="nowrap">Chuyên khoa Võng mạc &amp; Dịch kính</span><br>25 năm kinh nghiệm</p>
+      </article>
+    </div>
+    <p class="center more reveal"><a class="link-more" href="doi-ngu-bac-si.html">Xem chi tiết</a></p>
+  </section>
+
+  <section class="section equip-home" id="thiet-bi">
+    <h2 class="h2 reveal">Hệ thống trang thiết bị hiện đại</h2>
+    <div class="equip-row">
+      <div class="equip-card box reveal left"><img src="img/may_1.png" alt="Máy sinh hiển vi khám mắt"></div>
+      <div class="equip-card photo reveal zoom" style="--d:.12s"><img src="img/htttb.jpg" alt="Phòng khám trang bị hiện đại"></div>
+      <div class="equip-card box reveal right" style="--d:.24s"><img src="img/may2.png" alt="Máy đo nhãn áp"></div>
+    </div>
+    <p class="center more reveal"><a class="link-more" href="trang-thiet-bi.html">Xem chi tiết</a></p>
+  </section>
+
+  <section class="section service-home" id="dich-vu">
+    <div class="service-wrap">
+      <div>
+        <h2 class="h2 reveal">Dịch vụ uy tín<br>Chăm sóc tận tình</h2>
+        <ul class="service-list reveal" style="--d:.1s">
+          <li><a href="chi-tiet-dich-vu.html">Khám mắt tổng quát</a></li>
+          <li><a href="dich-vu.html#kham-do-cat-kinh">Khám &amp; Đo cắt kính</a></li>
+          <li><a href="dich-vu.html#phau-thuat-khuc-xa">Phẫu thuật khúc xạ</a></li>
+          <li><a href="dich-vu.html#thay-thuy-tinh-the">Điều trị đục thủy tinh thể</a></li>
+          <li><a href="dich-vu.html#dieu-tri-vong-mac">Điều trị võng mạc</a></li>
+          <li><a href="dich-vu.html#kho-mat-ipl">Liệu trình Điều trị Khô mắt IPL</a></li>
+        </ul>
+        <a class="link-more more reveal" style="--d:.2s" href="dich-vu.html">Xem chi tiết</a>
+      </div>
+      <div class="service-img reveal right"><img src="img/tc_dichvu.webp" alt="Khám và đo cắt kính tại VisiCare"></div>
+    </div>
+  </section>
+
+  <section class="section review-home" id="danh-gia">
+    <h2 class="h2 reveal">Cảm nhận khách hàng</h2>
+    <div class="review-grid">
+      <figure class="reveal" style="--d:0.00s;--z:1.6;--o:96px 75px;--t:4px 10px">
+        <div class="pic"><img src="img/camnhan1.png" alt="Khách hàng chia sẻ cảm nhận"></div>
+        <figcaption>Mình đã đạt được thị lực 10/10 <br class="d">mà mình hằng mơ ước</figcaption>
+      </figure>
+      <figure class="reveal" style="--d:0.12s;--z:1.35;--o:112px 89px;--t:11px 12px">
+        <div class="pic"><img src="img/camnhan2.png" alt="Khách hàng chia sẻ cảm nhận"></div>
+        <figcaption>Gói gọn trong 3 từ : nhẹ nhàng, <br class="d">nhanh gọn, thoải mái</figcaption>
+      </figure>
+      <figure class="reveal" style="--d:0.24s;--z:1.85;--o:112px 50px;--t:-24px 5px">
+        <div class="pic"><img src="img/camnhan3.png" alt="Khách hàng chia sẻ cảm nhận"></div>
+        <figcaption>Mình chưa bao giờ nhìn rõ mọi <br class="d">thứ đến thế, rõ đến từng chi tiết</figcaption>
+      </figure>
+      <figure class="reveal" style="--d:0.36s;--z:1.5;--o:98px 63px;--t:-3px -7px">
+        <div class="pic"><img src="img/camnhan4.jpg" alt="Khách hàng chia sẻ cảm nhận"></div>
+        <figcaption>Ngày đầu tiên sau khi mổ cận <br class="d">thật sự là ngày sinh nhật thứ hai</figcaption>
+      </figure>
+    </div>
+    <p class="center more reveal"><a class="link-more" href="#">Xem chi tiết</a></p>
+  </section>
+</main>
+
+<footer class="footer" id="lien-he">
+  <div class="page">
+    <div class="brandbox reveal">
+      <img src="img/logo.jpg" alt="Logo VisiCare">
+      <h3>Phòng khám mắt VisiCare</h3>
+      <p class="tag">Hệ thống chăm sóc thị lực toàn diện,<br class="d"> minh bạch và tận tâm tại Hà Nội.</p>
+    </div>
+    <div class="info reveal" style="--d:.1s">
+      <h4>Liên hệ</h4>
+      <p>Địa chỉ: 102 Nguyễn Du, Hà Nội</p>
+      <p>Giờ làm việc: 7:30 - 12:00 &amp; 13:00 - 20:00<br>(Các ngày trong tuần)</p>
+      <p>Hotline:&nbsp; <a href="tel:0988000000">0988.XXX.XXX</a></p>
+      <p>Email: <a href="mailto:cskh@visicare.vn">cskh@visicare.vn</a></p>
+    </div>
+    <nav class="footer-links reveal" style="--d:.2s" aria-label="Liên kết nhanh">
+      <h4>Liên kết nhanh</h4>
+      <a href="index.html">Trang chủ</a>
+      <a href="dich-vu.html">Dịch vụ</a>
+      <a href="doi-ngu-bac-si.html">Đội ngũ bác sĩ</a>
+      <a href="trang-thiet-bi.html">Hệ thống trang thiết bị</a>
+      <a href="index.html#danh-gia">Đánh giá</a>
+      <a href="tra-cuu-ho-so.html">Tra cứu hồ sơ</a>
+      <a href="#lien-he">Liên hệ</a>
+    </nav>
+    <div class="bottom">
+      <span>Giấy phép: GP-Sở Y Tế Hà Nội số <span class="nowrap">1234/HNO-GPHĐ.</span></span>
+      <span>Copyright © 2026 Phòng khám mắt VisiCare</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-btns">
+  <a class="fab-zalo" href="#" aria-label="Chat Zalo"><img src="img/logozalo.webp" alt="Zalo"><span>Chat Zalo</span></a>
+  <a class="fab-call" href="tel:0988000000" aria-label="Gọi hotline"><img src="img/logophone.webp" alt="Gọi"><span>Gọi ngay</span></a>
+</div>
+<!-- ===== Hộp thoại ĐĂNG KÝ KHÁM: ẩn sẵn, hiện khi bấm nút có data-book ===== -->
+<div class="modal" id="dang-ky-kham" role="dialog" aria-modal="true" aria-labelledby="dk-title" hidden>
+  <div class="modal-overlay" data-close></div>
+  <div class="modal-card">
+    <button class="modal-x" type="button" aria-label="Đóng" data-close>&times;</button>
+    <form class="dk" novalidate>
+      <h2 id="dk-title">Đặt lịch khám</h2>
+      <div class="dk-grid">
+        <div class="dk-col">
+          <div class="field"><label for="dk-name">Họ tên<i>*</i></label><input id="dk-name" name="name" type="text" placeholder="Họ và tên..." autocomplete="name"><em>Vui lòng nhập họ tên</em></div>
+          <div class="field"><label for="dk-phone">Số điện thoại<i>*</i></label><input id="dk-phone" name="phone" type="tel" placeholder="(+84)" autocomplete="tel"><em>Vui lòng nhập số điện thoại hợp lệ</em></div>
+          <div class="field"><label for="dk-mail">Email</label><input id="dk-mail" name="email" type="email" placeholder="Địa chỉ email..." autocomplete="email"><em>Vui lòng nhập email hợp lệ</em></div>
+          <div class="field-row">
+            <div class="field"><label for="dk-dob">Ngày sinh</label><input id="dk-dob" name="dob" type="date"><em>Ngày sinh không hợp lệ</em></div>
+            <div class="field"><label for="dk-sex">Giới tính</label><select id="dk-sex" name="sex"><option value="">Chọn</option><option>Nam</option><option>Nữ</option><option>Khác</option></select></div>
+          </div>
+          <div class="field"><label for="dk-addr">Địa chỉ</label><input id="dk-addr" name="address" type="text" placeholder="Địa chỉ..." autocomplete="street-address"></div>
+        </div>
+        <div class="dk-col">
+          <div class="field-row">
+            <div class="field"><label for="dk-date">Ngày khám</label><input id="dk-date" name="date" type="date"><em>Ngày khám không hợp lệ</em></div>
+            <div class="field"><label for="dk-time">Giờ khám</label><select id="dk-time" name="time"><option value="">Chọn</option><option>07:30</option><option>08:00</option><option>08:30</option><option>09:00</option><option>09:30</option><option>10:00</option><option>10:30</option><option>11:00</option><option>11:30</option><option>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option><option>15:00</option><option>15:30</option><option>16:00</option><option>16:30</option><option>17:00</option><option>17:30</option><option>18:00</option><option>18:30</option><option>19:00</option><option>19:30</option></select><em>Giờ khám này đã qua, vui lòng chọn giờ khác</em></div>
+          </div>
+          <div class="field"><label for="dk-doc">Bác sĩ</label><select id="dk-doc" name="doctor"><option value="">Chọn bác sĩ</option><option>ThS.BS Nguyễn Minh Anh – Khúc xạ</option><option>TS.BS Phạm Thị Thanh Hương – Dịch kính võng mạc</option><option>TS.BS Lê Quang Huy – Đục thủy tinh thể</option><option>BSCKII Trần Thu Hà – Võng mạc</option><option>ThS.BS Nguyễn Văn Quang – Khúc xạ &amp; Đáy mắt</option><option>BS.CKI Đoàn Anh – Nhãn khoa tổng quát</option><option>PGS.TS.BS Trần Quốc Bảo – Giám đốc chuyên môn</option><option>Bác sĩ bất kỳ</option></select></div>
+          <div class="field"><label for="dk-svc">Dịch vụ</label><select id="dk-svc" name="service"><option value="">Chọn dịch vụ khám</option><option>Khám mắt tổng quát</option><option>Khám và đo cắt kính</option><option>Phẫu thuật khúc xạ</option><option>Phẫu thuật thay thủy tinh thể</option><option>Điều trị võng mạc</option><option>Liệu trình điều trị khô mắt IPL</option><option>Tái khám</option></select></div>
+          <div class="field grow"><label for="dk-note">Triệu chứng</label><textarea id="dk-note" name="note" placeholder="Mô tả triệu chứng hoặc lưu ý tại đây..."></textarea></div>
+        </div>
+      </div>
+      <div class="dk-actions"><button class="btn" type="submit">Xác nhận</button></div>
+    </form>
+    <div class="dk-done" hidden>
+      <div class="tick"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 25l10 10L38 12" fill="none" stroke="#1e8e3e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <h3>Đăng ký thành công!</h3>
+      <p class="done-msg"></p>
+      <button class="btn" type="button" data-close>Đóng</button>
+    </div>
+  </div>
+</div>
+<!-- ===== Hết hộp thoại Đăng ký khám ===== -->
+<script src="js/main.js"></script>
+</body>
+</html>
